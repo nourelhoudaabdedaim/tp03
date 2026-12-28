@@ -1,0 +1,9 @@
+[title] {
+    color: purple;
+}
+[type="text"] {
+    border: 3px solid black;
+}
+[class~="important"] {
+    font-weight: bold;
+}

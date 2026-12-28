@@ -1,0 +1,12 @@
+p[lang|="fr"] {
+    color: blue;
+}
+[href^="https"] {
+    color: green;
+}
+[src$=".jpg"] {
+    border: 3px solid red;
+}
+[title*="important"] {
+    background: yellow;
+}
