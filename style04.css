@@ -1,0 +1,19 @@
+div {
+    border: 4px solid #0070c0;
+    padding: 10px;
+    width: 420px;
+}
+h1 { border: 2px solid #c2185b; }
+p  { border: 2px dashed green; padding: 5px; }
+header {
+  border: 3px solid red ;
+}
+main {
+  border: 3px solid blue;
+}
+section {
+  border: 2px solid green;
+}
+footer{
+  border: 3px solid orange;
+}
